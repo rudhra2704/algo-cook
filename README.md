@@ -52,8 +52,7 @@ This project is built from the ground up using a modern frontend architecture de
 
 ## Live Demo
 
-**[View the Live Demo Here](#)** 
-*(Note: Insert your Vercel, Netlify, or GitHub Pages deployment link here)*
+**[https://algo-cook.vercel.app/](#)** 
 
 ---
 
