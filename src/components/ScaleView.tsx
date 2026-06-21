@@ -154,6 +154,27 @@ export default function ScaleView() {
           </>
         )}
       </div>
+
+      {/* ── Instructions ── */}
+      {!selectedIngredientId && parsed.instructions.length > 0 && (
+        <div className="mt-12 pt-8" style={{ borderTop: '1px solid var(--color-border)' }}>
+          <h2 className="font-heading text-2xl font-semibold mb-6" style={{ color: 'var(--color-text-primary)' }}>
+            Instructions
+          </h2>
+          <div className="space-y-4 max-w-3xl">
+            {parsed.instructions.map((step, idx) => (
+              <div key={idx} className="flex gap-4 p-5 rounded-xl animate-fade-up" style={{ animationDelay: `${idx * 50}ms`, background: 'var(--color-surface)', border: '1px solid var(--color-border)' }}>
+                <div className="shrink-0 w-8 h-8 rounded-full flex items-center justify-center font-mono text-sm font-bold" style={{ background: 'var(--color-surface-muted)', color: 'var(--color-text-primary)' }}>
+                  {idx + 1}
+                </div>
+                <p className="font-body text-base leading-relaxed pt-1" style={{ color: 'var(--color-text-secondary)' }}>
+                  {step}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   );
 }

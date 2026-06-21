@@ -6,6 +6,7 @@ import ScaleView from './components/ScaleView';
 import SavedRecipes from './components/SavedRecipes';
 import LandingPage from './components/LandingPage';
 import { useDarkMode } from './hooks/useDarkMode';
+import { Toaster } from './components/ui/toaster';
 
 function AppContent() {
   const { state } = useRecipe();
@@ -41,6 +42,7 @@ function AppContent() {
         {renderView()}
       </main>
       {savedOpen && <SavedRecipes onClose={() => setSavedOpen(false)} />}
+      <Toaster />
     </div>
   );
 }

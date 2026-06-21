@@ -45,18 +45,6 @@ function applyNonLinearScaling(
   };
 }
 
-/** Update instructions text when a substitution replaces an ingredient name */
-export function applySubstitutionToInstructions(
-  instructions: string[],
-  originalName: string,
-  substituteName: string,
-): string[] {
-  const lower = originalName.toLowerCase();
-  return instructions.map(inst => {
-    const re = new RegExp(`\\b${lower}\\b`, 'gi');
-    return inst.replace(re, substituteName);
-  });
-}
 
 export function scaleIngredients(
   parsedIngredients: ParsedIngredient[],

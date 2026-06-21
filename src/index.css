@@ -73,6 +73,56 @@
     --color-border: #2e2b28;
     --color-border-strong: #3e3b38;
 
+    --color-cat-dairy-bg: rgba(106, 80, 64, 0.15);
+    --color-cat-dairy-text: #d8cfc4;
+    --color-cat-dairy-border: rgba(106, 80, 64, 0.3);
+    --color-cat-grain-bg: rgba(74, 64, 48, 0.15);
+    --color-cat-grain-text: #d4cbb8;
+    --color-cat-grain-border: rgba(74, 64, 48, 0.3);
+    --color-cat-fat-bg: rgba(90, 74, 32, 0.15);
+    --color-cat-fat-text: #ddd0a8;
+    --color-cat-fat-border: rgba(90, 74, 32, 0.3);
+    --color-cat-sweetener-bg: rgba(90, 72, 32, 0.15);
+    --color-cat-sweetener-text: #e0d0a0;
+    --color-cat-sweetener-border: rgba(90, 72, 32, 0.3);
+    --color-cat-leavening-bg: rgba(42, 74, 42, 0.15);
+    --color-cat-leavening-text: #b8d4b8;
+    --color-cat-leavening-border: rgba(42, 74, 42, 0.3);
+    --color-cat-egg-bg: rgba(90, 72, 32, 0.15);
+    --color-cat-egg-text: #e0d0a0;
+    --color-cat-egg-border: rgba(90, 72, 32, 0.3);
+    --color-cat-liquid-bg: rgba(42, 58, 90, 0.15);
+    --color-cat-liquid-text: #b8c8dc;
+    --color-cat-liquid-border: rgba(42, 58, 90, 0.3);
+    --color-cat-spice-bg: rgba(90, 42, 40, 0.15);
+    --color-cat-spice-text: #dcb8b4;
+    --color-cat-spice-border: rgba(90, 42, 40, 0.3);
+    --color-cat-vegetable-bg: rgba(40, 72, 40, 0.15);
+    --color-cat-vegetable-text: #b8d0b8;
+    --color-cat-vegetable-border: rgba(40, 72, 40, 0.3);
+    --color-cat-fruit-bg: rgba(90, 40, 56, 0.15);
+    --color-cat-fruit-text: #dcb8c0;
+    --color-cat-fruit-border: rgba(90, 40, 56, 0.3);
+    --color-cat-protein-bg: rgba(74, 56, 48, 0.15);
+    --color-cat-protein-text: #d4c8bc;
+    --color-cat-protein-border: rgba(74, 56, 48, 0.3);
+    --color-cat-nut-bg: rgba(74, 60, 32, 0.15);
+    --color-cat-nut-text: #dcd0a8;
+    --color-cat-nut-border: rgba(74, 60, 32, 0.3);
+
+    --color-diet-vegan-bg: rgba(58, 106, 58, 0.15);
+    --color-diet-vegan-text: #8ab08e;
+    --color-diet-gf-bg: rgba(42, 58, 90, 0.15);
+    --color-diet-gf-text: #a8b8cc;
+    --color-diet-df-bg: rgba(90, 58, 42, 0.15);
+    --color-diet-df-text: #d8b4a0;
+    --color-diet-nf-bg: rgba(74, 60, 32, 0.15);
+    --color-diet-nf-text: #dcd0a8;
+    --color-diet-lf-bg: rgba(26, 74, 58, 0.15);
+    --color-diet-lf-text: #8eb8a8;
+    --color-diet-keto-bg: rgba(58, 26, 90, 0.15);
+    --color-diet-keto-text: #b8a0cc;
+
     /* shadcn dark tokens */
     --background: 24 8% 9%;
     --foreground: 37 15% 93%;

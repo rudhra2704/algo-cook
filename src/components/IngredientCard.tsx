@@ -9,18 +9,18 @@ interface Props {
 }
 
 const CATEGORY_COLORS: Record<string, { bg: string; text: string; border: string }> = {
-  dairy:     { bg: '#f0ede8', text: '#6a5040', border: '#d8cfc4' },
-  grain:     { bg: '#ede8df', text: '#4a4030', border: '#d4cbb8' },
-  fat:       { bg: '#f5f0e0', text: '#5a4a20', border: '#ddd0a8' },
-  sweetener: { bg: '#f5eedf', text: '#5a4820', border: '#e0d0a0' },
-  leavening: { bg: '#e8f0e8', text: '#2a4a2a', border: '#b8d4b8' },
-  egg:       { bg: '#f5f0e0', text: '#5a4820', border: '#e0d0a0' },
-  liquid:    { bg: '#e8eef5', text: '#2a3a5a', border: '#b8c8dc' },
-  spice:     { bg: '#f5e8e4', text: '#5a2a28', border: '#dcb8b4' },
-  vegetable: { bg: '#e8f0e8', text: '#284828', border: '#b8d0b8' },
-  fruit:     { bg: '#f5e8ec', text: '#5a2838', border: '#dcb8c0' },
-  protein:   { bg: '#f0ece8', text: '#4a3830', border: '#d4c8bc' },
-  nut:       { bg: '#f5f0e4', text: '#4a3c20', border: '#dcd0a8' },
+  dairy:     { bg: 'var(--color-cat-dairy-bg, #f0ede8)', text: 'var(--color-cat-dairy-text, #6a5040)', border: 'var(--color-cat-dairy-border, #d8cfc4)' },
+  grain:     { bg: 'var(--color-cat-grain-bg, #ede8df)', text: 'var(--color-cat-grain-text, #4a4030)', border: 'var(--color-cat-grain-border, #d4cbb8)' },
+  fat:       { bg: 'var(--color-cat-fat-bg, #f5f0e0)', text: 'var(--color-cat-fat-text, #5a4a20)', border: 'var(--color-cat-fat-border, #ddd0a8)' },
+  sweetener: { bg: 'var(--color-cat-sweetener-bg, #f5eedf)', text: 'var(--color-cat-sweetener-text, #5a4820)', border: 'var(--color-cat-sweetener-border, #e0d0a0)' },
+  leavening: { bg: 'var(--color-cat-leavening-bg, #e8f0e8)', text: 'var(--color-cat-leavening-text, #2a4a2a)', border: 'var(--color-cat-leavening-border, #b8d4b8)' },
+  egg:       { bg: 'var(--color-cat-egg-bg, #f5f0e0)', text: 'var(--color-cat-egg-text, #5a4820)', border: 'var(--color-cat-egg-border, #e0d0a0)' },
+  liquid:    { bg: 'var(--color-cat-liquid-bg, #e8eef5)', text: 'var(--color-cat-liquid-text, #2a3a5a)', border: 'var(--color-cat-liquid-border, #b8c8dc)' },
+  spice:     { bg: 'var(--color-cat-spice-bg, #f5e8e4)', text: 'var(--color-cat-spice-text, #5a2a28)', border: 'var(--color-cat-spice-border, #dcb8b4)' },
+  vegetable: { bg: 'var(--color-cat-vegetable-bg, #e8f0e8)', text: 'var(--color-cat-vegetable-text, #284828)', border: 'var(--color-cat-vegetable-border, #b8d0b8)' },
+  fruit:     { bg: 'var(--color-cat-fruit-bg, #f5e8ec)', text: 'var(--color-cat-fruit-text, #5a2838)', border: 'var(--color-cat-fruit-border, #dcb8c0)' },
+  protein:   { bg: 'var(--color-cat-protein-bg, #f0ece8)', text: 'var(--color-cat-protein-text, #4a3830)', border: 'var(--color-cat-protein-border, #d4c8bc)' },
+  nut:       { bg: 'var(--color-cat-nut-bg, #f5f0e4)', text: 'var(--color-cat-nut-text, #4a3c20)', border: 'var(--color-cat-nut-border, #dcd0a8)' },
   other:     { bg: 'var(--color-surface-dim)', text: 'var(--color-text-secondary)', border: 'var(--color-border)' },
 };
 

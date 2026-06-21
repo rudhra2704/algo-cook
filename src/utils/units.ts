@@ -125,8 +125,3 @@ export function convertUnit(value: number, fromUnit: string, toSystem: UnitSyste
 
   return { value, unit: normFrom };
 }
-
-export function getUnitType(unit: string): 'volume' | 'weight' | 'count' | 'other' {
-  const norm = normalizeUnit(unit);
-  return UNITS[norm]?.type ?? 'other';
-}

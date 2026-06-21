@@ -3,7 +3,7 @@ const FRACTIONS: Array<[number, string]> = [
   [1/2, '1/2'], [5/8, '5/8'], [2/3, '2/3'], [3/4, '3/4'], [7/8, '7/8'],
 ];
 
-export function toFraction(value: number): string {
+function toFraction(value: number): string {
   if (value === 0) return '0';
   if (!isFinite(value)) return String(value);
 

@@ -3,14 +3,15 @@ import { useRecipe } from '../context/RecipeContext';
 import substitutions from '../data/substitutions';
 import ingredients from '../data/ingredients';
 import type { SubstituteOption } from '../data/substitutions';
+import { useToast } from '../hooks/use-toast';
 
 const DIETARY_COLORS: Record<string, { bg: string; text: string }> = {
-  'vegan':       { bg: '#e8f0e8', text: '#3a6a3a' },
-  'gluten-free': { bg: '#e8eeF5', text: '#2a3a5a' },
-  'dairy-free':  { bg: '#f5eee8', text: '#5a3a2a' },
-  'nut-free':    { bg: '#f5f0e4', text: '#4a3c20' },
-  'low-FODMAP':  { bg: '#e8f5f0', text: '#1a4a3a' },
-  'keto':        { bg: '#f0e8f5', text: '#3a1a5a' },
+  'vegan':       { bg: 'var(--color-diet-vegan-bg, #e8f0e8)', text: 'var(--color-diet-vegan-text, #3a6a3a)' },
+  'gluten-free': { bg: 'var(--color-diet-gf-bg, #e8eef5)', text: 'var(--color-diet-gf-text, #2a3a5a)' },
+  'dairy-free':  { bg: 'var(--color-diet-df-bg, #f5eee8)', text: 'var(--color-diet-df-text, #5a3a2a)' },
+  'nut-free':    { bg: 'var(--color-diet-nf-bg, #f5f0e4)', text: 'var(--color-diet-nf-text, #4a3c20)' },
+  'low-FODMAP':  { bg: 'var(--color-diet-lf-bg, #e8f5f0)', text: 'var(--color-diet-lf-text, #1a4a3a)' },
+  'keto':        { bg: 'var(--color-diet-keto-bg, #f0e8f5)', text: 'var(--color-diet-keto-text, #3a1a5a)' },
 };
 
 function CompatibilityBar({ score }: { score: number }) {
@@ -188,7 +189,6 @@ export default function SubstitutionModal() {
   const rule = kbId ? substitutions[kbId] : null;
   const kbData = kbId ? ingredients[kbId] : null;
 
-  // Sort substitutes: dietary preference matches first, then by score
   const sortedSubstitutes = rule
     ? [...rule.substitutes].sort((a, b) => {
         const aMatch = dietaryPreferences.filter(p => a.dietaryFlags.includes(p as never)).length;
@@ -198,6 +198,8 @@ export default function SubstitutionModal() {
       })
     : [];
 
+  const { toast } = useToast();
+
   function handleApply(option: SubstituteOption) {
     dispatch({
       type: 'APPLY_SUBSTITUTION',
@@ -206,6 +208,11 @@ export default function SubstitutionModal() {
         substituteId: option.ingredientId,
         substituteName: option.name,
       },
+    });
+
+    toast({
+      title: "Substitution Applied",
+      description: `Successfully substituted with ${option.name}.`,
     });
   }
 
